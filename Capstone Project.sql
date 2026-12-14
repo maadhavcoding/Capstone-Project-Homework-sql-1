@@ -61,4 +61,5 @@ SELECT MAX(Salary) AS HighestSalary
 FROM Employees;
 
 SELECT MIN(Salary) AS LowestSalary
-FROM Employees;
+FROM Employees
+
